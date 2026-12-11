@@ -35,3 +35,5 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
+
+# Rebuild after aligning Java and Kotlin JVM targets.
